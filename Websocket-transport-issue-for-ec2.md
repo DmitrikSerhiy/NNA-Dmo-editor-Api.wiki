@@ -4,3 +4,5 @@ For each new instance which requires tcp comunication via websocket protocol ins
 `Add-WindowsFeature Web-WebSockets`
 
 Then error: "None of the transports supported by the client are supported by the server" should be gone.
+
+Use `Get-WindowsFeature | Where-Object {$_. installstate -eq "installed"} | Format-List Name,Installstate | more` command to check whether protocol is installed
