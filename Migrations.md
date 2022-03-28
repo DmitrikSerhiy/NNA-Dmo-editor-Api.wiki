@@ -5,11 +5,11 @@
 
 #### keep connection string sync in NoNameContextFactory.cs (migration helper) and in DbOptions.cs (extension)
 
-for Azure:
+#### For Azure:
 1. dotnet ef migrations add migrationName --project Persistence
 2. Set connection string manually in MigrationHelper.cs 
-3. dotnet ef database update --project API
+3. dotnet ef database update --project .\API\
 
-#### Initial project 
+#### For Initial project 
 1. dotnet tool install dotnet-ef --global
 1. dotnet ef database update --project .\API\
