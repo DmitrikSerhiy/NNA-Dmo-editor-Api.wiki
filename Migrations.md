@@ -10,3 +10,6 @@ for Azure:
 2. Set connection string manually in MigrationHelper.cs 
 3. dotnet ef database update --project API
 
+Initial project 
+dotnet tool install dotnet-ef --global
+dotnet ef database update --project .\API\
